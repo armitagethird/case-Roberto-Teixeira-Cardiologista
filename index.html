@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dr. Roberto Teixeira — Cardiologista em São Paulo. Especialista em cardiologia clínica, ecocardiografia e check-up cardíaco. Agende sua consulta.">
+  <meta name="keywords" content="cardiologista, cardiologia, ecocardiografia, check-up cardíaco, arritmias, São Paulo, Dr. Roberto Teixeira">
+  <meta name="author" content="Dr. Roberto Teixeira">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dr. Roberto Teixeira — Cardiologista">
+  <meta property="og:description" content="Cuidando do seu coração com humanidade e excelência. Agende sua consulta com um dos melhores cardiologistas de São Paulo.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/doctor-hero.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dr. Roberto Teixeira — Cardiologista">
+  <meta name="twitter:description" content="Cuidando do seu coração com humanidade e excelência.">
+
+  <title>Dr. Roberto Teixeira — Cardiologista | São Paulo</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#F5F0EB',
+            'cream-dark': '#E8E0D8',
+            red: { DEFAULT: '#C4564A', light: '#D4746A', dark: '#8B3A33' },
+            charcoal: '#2C2C2C',
+            'gray-warm': '#7A7A72',
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'Georgia', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="font-body bg-cream text-charcoal">
+  <!-- Grain Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Skip to content (Accessibility) -->
+  <a href="#main-content" class="skip-to-content">Pular para o conteúdo</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Navegação principal">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <a href="#" class="nav-logo" aria-label="Dr. Roberto Teixeira - Página inicial">
+        Dr. Roberto<span>.</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="nav-links hidden md:flex items-center gap-8">
+        <a href="#sobre">Sobre</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#contato" class="btn-cta text-sm !py-2.5 !px-5">Agendar Consulta</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="mobile-menu-btn md:hidden" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Menu de navegação">
+    <a href="#sobre">Sobre</a>
+    <a href="#especialidades">Especialidades</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#localizacao">Localização</a>
+    <a href="#contato" class="btn-cta mt-4">Agendar Consulta</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <!-- Hero Image (right side on desktop, top on mobile) -->
+    <div class="hero-image-wrapper">
+      <img src="assets/doctor-hero.png" alt="Dr. Roberto Teixeira, Cardiologista" class="hero-image" loading="eager" fetchpriority="high">
+    </div>
+
+    <!-- Hero Content -->
+    <div class="hero-content max-w-7xl mx-auto px-6 py-20 md:py-0 w-full">
+      <div class="max-w-xl">
+        <p class="section-label reveal">Cardiologista — CRM/SP 142.857</p>
+        <h1 class="font-display text-[clamp(2.5rem,6vw,4.5rem)] font-bold leading-[1.05] tracking-tight mb-6 reveal" style="transition-delay: 0.1s;">
+          Cuidando do seu<br>
+          <span class="text-red">coração</span> com<br>
+          humanidade.
+        </h1>
+        <p class="text-gray-warm text-lg leading-relaxed mb-10 max-w-md reveal" style="transition-delay: 0.2s;">
+          Mais de 20 anos dedicados à cardiologia clínica, com uma abordagem que une ciência de ponta e acolhimento genuíno.
+        </p>
+        <div class="flex flex-wrap gap-4 reveal" style="transition-delay: 0.3s;">
+          <a href="#contato" class="btn-cta">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Agendar Consulta
+          </a>
+          <a href="#sobre" class="btn-outline">Conheça o Dr. Roberto</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== STATS BAR ===== -->
+    <section class="bg-white py-10 md:py-14 border-y border-cream-dark/30" aria-label="Números do Dr. Roberto">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center stagger-children">
+          <div class="reveal">
+            <div class="stat-number" data-count="20" data-suffix="+">0</div>
+            <p class="text-gray-warm text-sm mt-2">Anos de Experiência</p>
+          </div>
+          <div class="reveal">
+            <div class="stat-number" data-count="15000" data-suffix="+">0</div>
+            <p class="text-gray-warm text-sm mt-2">Pacientes Atendidos</p>
+          </div>
+          <div class="reveal">
+            <div class="stat-number" data-count="8000" data-suffix="+">0</div>
+            <p class="text-gray-warm text-sm mt-2">Exames Realizados</p>
+          </div>
+          <div class="reveal">
+            <div class="stat-number" data-count="98" data-suffix="%">0</div>
+            <p class="text-gray-warm text-sm mt-2">Satisfação dos Pacientes</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE / ABOUT ===== -->
+    <section id="sobre" class="py-20 md:py-32">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+          <!-- Image -->
+          <div class="reveal-left">
+            <div class="relative">
+              <div class="rounded-2xl overflow-hidden shadow-2xl shadow-charcoal/10">
+                <img src="assets/doctor-about.png" alt="Dr. Roberto Teixeira em seu consultório" class="w-full h-auto object-cover" loading="lazy">
+              </div>
+              <!-- Decorative accent -->
+              <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-red/10 rounded-2xl -z-10" aria-hidden="true"></div>
+              <div class="absolute -top-4 -left-4 w-16 h-16 bg-cream-dark rounded-2xl -z-10" aria-hidden="true"></div>
+            </div>
+          </div>
+          <!-- Text -->
+          <div class="reveal-right">
+            <p class="section-label">Sobre</p>
+            <span class="signature-line mb-6"></span>
+            <h2 class="section-title mb-6">Uma cardiologia<br>que acolhe.</h2>
+            <p class="text-gray-warm leading-relaxed mb-4">
+              Dr. Roberto Teixeira é formado pela Faculdade de Medicina da USP, com residência em Cardiologia pelo InCor (Instituto do Coração do Hospital das Clínicas) e título de especialista pela Sociedade Brasileira de Cardiologia.
+            </p>
+            <p class="text-gray-warm leading-relaxed mb-4">
+              Sua prática médica é guiada por um princípio: <strong class="text-charcoal">ouvir antes de diagnosticar</strong>. Cada paciente é único, e cada consulta é um espaço de confiança e cuidado.
+            </p>
+            <p class="text-gray-warm leading-relaxed mb-8">
+              Além da clínica, o Dr. Roberto é membro da American Heart Association e atua como professor colaborador em programas de educação médica continuada.
+            </p>
+            <a href="#contato" class="btn-cta">Agendar com Dr. Roberto</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ESPECIALIDADES ===== -->
+    <section id="especialidades" class="py-20 md:py-32 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <p class="section-label">Especialidades</p>
+          <span class="signature-line mx-auto mb-6"></span>
+          <h2 class="section-title">Áreas de atuação</h2>
+          <p class="text-gray-warm mt-4 max-w-2xl mx-auto">Atendimento especializado com tecnologia de ponta e abordagem humanizada para cada caso.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 stagger-children">
+          <!-- Card 1 -->
+          <div class="specialty-card reveal">
+            <div class="specialty-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 class="font-display text-xl font-semibold mb-3">Cardiologia Clínica</h3>
+            <p class="text-gray-warm text-sm leading-relaxed">Avaliação completa da saúde cardiovascular, diagnóstico e acompanhamento de doenças do coração.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="specialty-card reveal">
+            <div class="specialty-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="font-display text-xl font-semibold mb-3">Ecocardiografia</h3>
+            <p class="text-gray-warm text-sm leading-relaxed">Exame de imagem não invasivo que avalia a estrutura e o funcionamento do coração em tempo real.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="specialty-card reveal">
+            <div class="specialty-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="font-display text-xl font-semibold mb-3">Check-up Cardíaco</h3>
+            <p class="text-gray-warm text-sm leading-relaxed">Avaliação preventiva completa com exames de ponta para detecção precoce de riscos cardiovasculares.</p>
+          </div>
+          <!-- Card 4 -->
+          <div class="specialty-card reveal">
+            <div class="specialty-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="font-display text-xl font-semibold mb-3">Arritmias</h3>
+            <p class="text-gray-warm text-sm leading-relaxed">Diagnóstico e tratamento de alterações do ritmo cardíaco com monitoramento avançado e cuidado contínuo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIFERENCIAIS / STORYTELLING ===== -->
+    <section id="diferenciais" class="py-20 md:py-32">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-20 reveal">
+          <p class="section-label">Diferenciais</p>
+          <span class="signature-line mx-auto mb-6"></span>
+          <h2 class="section-title">Por que escolher<br>o Dr. Roberto?</h2>
+        </div>
+
+        <!-- Differential 1 -->
+        <div class="diff-item mb-20">
+          <div class="reveal-left">
+            <p class="section-label">01</p>
+            <h3 class="font-display text-2xl md:text-3xl font-semibold mb-4">Consultas com tempo<br>e atenção de verdade</h3>
+            <p class="text-gray-warm leading-relaxed mb-4">
+              Nada de consultas de 10 minutos. O Dr. Roberto dedica o tempo necessário para ouvir, examinar e explicar — sem pressa, sem jargão médico desnecessário.
+            </p>
+            <p class="text-gray-warm leading-relaxed">
+              Cada paciente sai do consultório entendendo sua saúde, seus exames e seu tratamento.
+            </p>
+          </div>
+          <div class="diff-image reveal-right">
+            <img src="assets/clinic-interior.png" alt="Consultório elegante e acolhedor do Dr. Roberto Teixeira" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Differential 2 -->
+        <div class="diff-item mb-20">
+          <div class="reveal-right">
+            <p class="section-label">02</p>
+            <h3 class="font-display text-2xl md:text-3xl font-semibold mb-4">Tecnologia de ponta<br>a serviço do paciente</h3>
+            <p class="text-gray-warm leading-relaxed mb-4">
+              Equipamentos de última geração para ecocardiografia, teste ergométrico e monitoramento cardíaco — tudo no mesmo espaço, com conforto e rapidez.
+            </p>
+            <p class="text-gray-warm leading-relaxed">
+              Resultados precisos e laudos detalhados para o melhor acompanhamento da sua saúde.
+            </p>
+          </div>
+          <div class="diff-image reveal-left">
+            <img src="assets/doctor-procedure.png" alt="Dr. Roberto Teixeira realizando ecocardiograma" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Differential 3 -->
+        <div class="diff-item">
+          <div class="reveal-left">
+            <p class="section-label">03</p>
+            <h3 class="font-display text-2xl md:text-3xl font-semibold mb-4">Acompanhamento<br>que não para na consulta</h3>
+            <p class="text-gray-warm leading-relaxed mb-4">
+              O cuidado do Dr. Roberto vai além do consultório. Com acompanhamento contínuo, você tem suporte para dúvidas, ajustes de medicação e orientações entre consultas.
+            </p>
+            <p class="text-gray-warm leading-relaxed">
+              Seu coração em boas mãos — antes, durante e depois.
+            </p>
+          </div>
+          <div class="diff-image reveal-right">
+            <img src="assets/stethoscope-detail.png" alt="Estetoscópio médico em detalhe" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DEPOIMENTOS ===== -->
+    <section id="depoimentos" class="py-20 md:py-32 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 reveal">
+          <p class="section-label">Depoimentos</p>
+          <span class="signature-line mx-auto mb-6"></span>
+          <h2 class="section-title">O que dizem os<br>nossos pacientes</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 stagger-children">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
+            <p class="testimonial-text">"Pela primeira vez, saí de uma consulta cardiológica entendendo tudo sobre minha saúde. O Dr. Roberto é atencioso, paciente e extremamente competente."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center font-display font-bold text-red text-sm">MC</div>
+              <div>
+                <p class="font-semibold text-sm">Maria Cecília R.</p>
+                <p class="text-gray-warm text-xs">Paciente há 5 anos</p>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
+            <p class="testimonial-text">"Fiz meu check-up cardíaco com o Dr. Roberto e fiquei impressionado com a estrutura do consultório e a clareza nas explicações. Recomendo de olhos fechados."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center font-display font-bold text-red text-sm">JA</div>
+              <div>
+                <p class="font-semibold text-sm">João Augusto S.</p>
+                <p class="text-gray-warm text-xs">Check-up anual</p>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
+            <p class="testimonial-text">"Depois de anos com arritmia mal tratada, encontrei no Dr. Roberto o profissional certo. Ele mudou minha qualidade de vida. Serei eternamente grata."</p>
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center font-display font-bold text-red text-sm">AF</div>
+              <div>
+                <p class="font-semibold text-sm">Ana Flávia M.</p>
+                <p class="text-gray-warm text-xs">Tratamento de arritmia</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LOCALIZAÇÃO ===== -->
+    <section id="localizacao" class="py-20 md:py-32">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="reveal-left">
+            <p class="section-label">Localização</p>
+            <span class="signature-line mb-6"></span>
+            <h2 class="section-title mb-6">Venha nos<br>conhecer.</h2>
+            <div class="space-y-4 text-gray-warm">
+              <div class="flex items-start gap-3">
+                <svg class="w-5 h-5 text-red mt-1 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <p class="text-charcoal font-semibold">Clínica CardioVida</p>
+                  <p>Av. Paulista, 1578 — Conjunto 1204</p>
+                  <p>Bela Vista, São Paulo — SP</p>
+                  <p>CEP: 01310-200</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-red flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <p>(11) 3456-7890</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-red flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <p>contato@drrobertoteixeira.com.br</p>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-red flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <div>
+                  <p>Seg–Sex: 8h às 19h</p>
+                  <p>Sáb: 8h às 13h</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Map -->
+          <div class="reveal-right rounded-2xl overflow-hidden shadow-lg">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197535854982!2d-46.65614892468091!3d-23.561414161718!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+              width="100%"
+              height="400"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localização da Clínica CardioVida na Av. Paulista">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA FINAL ===== -->
+    <section id="contato" class="py-12 md:py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="cta-section py-16 md:py-24 px-8 md:px-16 text-center text-white relative z-10">
+          <div class="reveal">
+            <p class="text-white/70 text-sm font-semibold tracking-widest uppercase mb-4">Agende sua consulta</p>
+            <h2 class="font-display text-[clamp(2rem,4vw,3.5rem)] font-bold leading-tight mb-6">
+              Seu coração merece<br>atenção especial.
+            </h2>
+            <p class="text-white/80 max-w-xl mx-auto mb-10 leading-relaxed">
+              Não espere os sintomas aparecerem. Agende uma consulta com o Dr. Roberto Teixeira e cuide do seu coração com quem entende e se importa.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+              <a href="https://wa.me/5511934567890?text=Olá! Gostaria de agendar uma consulta com o Dr. Roberto Teixeira." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white text-red-dark font-semibold py-3.5 px-8 rounded-full hover:bg-cream transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Agendar pelo WhatsApp
+              </a>
+              <a href="tel:+551134567890" class="inline-flex items-center gap-2 bg-transparent border-2 border-white/40 text-white font-semibold py-3.5 px-8 rounded-full hover:bg-white/10 transition-all duration-300">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Ligar Agora
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-charcoal text-white py-16" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-12 mb-12">
+        <!-- Brand -->
+        <div>
+          <a href="#" class="font-display text-xl font-bold">Dr. Roberto<span class="text-red">.</span></a>
+          <p class="text-gray-warm mt-4 text-sm leading-relaxed max-w-xs">
+            Cardiologista em São Paulo. Cuidando do seu coração com humanidade, ciência e dedicação há mais de 20 anos.
+          </p>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold text-sm uppercase tracking-widest mb-4 text-white/60">Links Rápidos</h4>
+          <nav aria-label="Links do rodapé" class="space-y-2.5">
+            <a href="#sobre" class="footer-link block">Sobre o Médico</a>
+            <a href="#especialidades" class="footer-link block">Especialidades</a>
+            <a href="#depoimentos" class="footer-link block">Depoimentos</a>
+            <a href="#localizacao" class="footer-link block">Localização</a>
+            <a href="#contato" class="footer-link block">Agendar Consulta</a>
+          </nav>
+        </div>
+        <!-- Contact -->
+        <div>
+          <h4 class="font-semibold text-sm uppercase tracking-widest mb-4 text-white/60">Contato</h4>
+          <div class="space-y-2.5 text-sm text-gray-warm">
+            <p>(11) 3456-7890</p>
+            <p>contato@drrobertoteixeira.com.br</p>
+            <p>Av. Paulista, 1578 — Conj. 1204</p>
+            <p>São Paulo — SP</p>
+          </div>
+          <!-- Social -->
+          <div class="flex gap-4 mt-6">
+            <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white/60 hover:text-red hover:border-red transition-colors">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white/60 hover:text-red hover:border-red transition-colors">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white/60 hover:text-red hover:border-red transition-colors">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Bottom -->
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-warm">
+        <p>© 2026 Dr. Roberto Teixeira. Todos os direitos reservados.</p>
+        <p>CRM/SP 142.857 — Cardiologia RQE 45.892</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JS -->
+  <script src="main.js"></script>
+</body>
+</html>
